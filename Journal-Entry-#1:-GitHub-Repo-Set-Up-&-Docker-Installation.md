@@ -1,7 +1,7 @@
 ## Table of Contents
 * [Initial Set Up](#initial-set-up)
   * [Duration](#duration)
-  * [Objective](#objectives)
+  * [Objectives](#objectives)
   * [Progress](#progress)
   * [Conclusion](#conclusion)
 * [Notes and References](#notes-and-references)
