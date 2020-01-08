@@ -6,7 +6,7 @@
 
 ## My Info
 * **My Name:** Dianna McAllister
-* **Github Handle:** diannamcallister
+* **GitHub Handle:** diannamcallister
 * **Link to Course Repo:** [Dianna's Repo](https://github.com/bcb420-2020/student_diannamcallister)
 
 ## Journal Entries
