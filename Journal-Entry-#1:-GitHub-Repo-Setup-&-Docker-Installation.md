@@ -1,11 +1,11 @@
 ## Table of Contents
-* [Initial Set Up](#initial-set-up)
+* [GitHub Repo Setup & Docker Installation](#repo-setup-and-docker-installation)
   * [Duration](#duration)
   * [Objectives](#objectives)
   * [Progress](#progress)
   * [Conclusion](#conclusion)
 * [Notes and References](#notes-and-references)
-## Initial Set Up
+## Repo Setup and Docker Installation
 ### _Duration_
 * **Start:** January 7, 2020
 * **End:** January 7, 2020
