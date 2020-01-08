@@ -10,5 +10,6 @@
 * **Link to Course Repo:** [Dianna's Repo](https://github.com/bcb420-2020/student_diannamcallister)
 
 ## Journal Entries
+* [Journal Entry #1: Initial Set Up](https://github.com/bcb420-2020/student_diannamcallister/wiki/Journal-Entry-%231:-Initial-Set-Up)
 
 ## Insights
