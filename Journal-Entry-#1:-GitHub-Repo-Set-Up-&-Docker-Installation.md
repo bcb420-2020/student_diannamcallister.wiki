@@ -36,6 +36,8 @@
     * **To check** if the docker container was created, execute the command: ```docker ps -a```. If the create command executed properly, one of the listings under the heading "NAMES" should be the name of the docker you created (in my case, it showed dianna_test).
 
 ### _Conclusion_
+* Docker containers are extremely useful to keep a working environment consistent.
+* Docker containers are easy and quickly (from what I saw with the image I used) created from a docker image, however creating a Docker image takes much more time (from the Dockerfile I used it seemed this way)
 
 ## Notes and References
 * Go [here](https://docker-curriculum.com/#dockerfile) to find out how to build a docker image using a Dockerfile.
