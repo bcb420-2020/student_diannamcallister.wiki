@@ -28,7 +28,7 @@
     * This took the most time (as well as step 4) as I never created a docker image before.
     * Needed to first create a file called ```Dockerfile``` (no extension!) from the [BCB420 Dockerfile](https://github.com/bcb420-2020/General_Course_Info/blob/master/Dockerfile). I placed this file in my folder for this course on my laptop.
     * Using terminal, go to the location of the newly-created Dockerfile on my laptop 
-    * Using terminal, execute the command: ```docker build .``` in the course folder to create the docker container.
+    * Using terminal, execute the command: ```docker build .``` in the course folder to create the docker image.
     * **To check** that the docker image was created, execute the command: ```docker images```. If the build command executed properly, then one of the listings under the heading "REPOSITORY" should be bioconductor/release_core2.
     * If you would prefer to name your image, you can instead add a tag and execute the command: ```docker build -t <name of image> .```
 4. Create a Docker Container 
