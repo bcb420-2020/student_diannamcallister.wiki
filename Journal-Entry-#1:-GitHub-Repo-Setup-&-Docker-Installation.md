@@ -30,14 +30,15 @@
     * Using terminal, go to the location of the newly-created Dockerfile on my laptop 
     * Using terminal, execute the command: ```docker build .``` in the course folder to create the docker container.
     * **To check** that the docker image was created, execute the command: ```docker images```. If the build command executed properly, then one of the listings under the heading "REPOSITORY" should be bioconductor/release_core2.
+    * If you would prefer to name your image, you can instead add a tag and execute the command: ```docker build -t <name of image> .```
 4. Create a Docker Container 
     * This took the most time (as well as step 3) as I never created a docker container before.
     * Using terminal, execute the command: ```docker create --name <choose name of docker> -p <choose port> bioconductor/release_core2:R3.6.0_Bioc3.9```. The exact command I had used was: ```docker create --name dianna_test -p 80:80 bioconductor/release_core2:R3.6.0_Bioc3.9```.
-    * **To check** if the docker container was created, execute the command: ```docker ps -a```. If the create command executed properly, one of the listings under the heading "NAMES" should be the name of the docker you created (in my case, it showed dianna_test).
+    * **To check** if the docker container was created, execute the command: ```docker ps -a```. If the create command executed properly, one of the listings under the heading "NAMES" should be the name of the docker container you created (in my case, it showed dianna_test) and under the heading "STATUS" in the same row as the name of your container it should say "Created". Make sure to wait a few minutes before using this check to be certain that the docker container was created correctly instead of exiting.
 
 ### _Conclusion_
 * Docker containers are extremely useful to keep a working environment consistent.
-* Docker containers are easy and quickly (from what I saw with the image I used) created from a docker image, however creating a Docker image takes much more time (from the Dockerfile I used it seemed this way)
+* Docker containers are easy and quickly created from a docker image, however creating a Docker image takes much more time
 
 ## Notes and References
 * Go [here](https://docker-curriculum.com/#dockerfile) to find out how to build a docker image using a Dockerfile.
