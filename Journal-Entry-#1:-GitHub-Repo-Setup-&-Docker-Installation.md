@@ -43,4 +43,4 @@
 ## Notes and References
 * Go [here](https://docker-curriculum.com/#dockerfile) to find out how to build a docker image using a Dockerfile.
 * Go [here](https://www.scalyr.com/blog/create-docker-image/) to find out how to build a docker container using a docker image.
-* If you want to remove a docker, first find the Container ID by executing: ```docker ps -a```, then execute the command: ```docker rm <CONTAINER ID>```
+* If you want to remove a docker, first find the Container ID by executing: ```docker ps -a``` and looking under the heading "CONTAINER ID" that is in the same row as the name of your image, then execute the command: ```docker rm <CONTAINER ID>```
