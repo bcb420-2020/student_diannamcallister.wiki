@@ -7,6 +7,8 @@
 ## My Info
 * **My Name:** Dianna McAllister
 * **GitHub Handle:** diannamcallister
+* **Programs:** Bioinformatics Specialist and Computer Science Major (Third Year)
+* **Email:** [dianna.mcallister@mail.utoronto.ca](mailto:dianna.mcallister@mail.utoronto.ca)
 * **Link to Course Repo:** [Dianna's Repo](https://github.com/bcb420-2020/student_diannamcallister)
 
 ## Journal Entries
