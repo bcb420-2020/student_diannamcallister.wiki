@@ -12,6 +12,7 @@
 * **Link to Course Repo:** [Dianna's Repo](https://github.com/bcb420-2020/student_diannamcallister)
 
 ## Journal Entries
+* [Journal Entry #0: Preparatory Material Review](https://github.com/bcb420-2020/student_diannamcallister/wiki/Journal-Entry-%230:-Preparatory-Material-Review)
 * [Journal Entry #1: GitHub Repo Setup & Docker Installation](https://github.com/bcb420-2020/student_diannamcallister/wiki/Journal-Entry-%231:-GitHub-Repo-Setup-&-Docker-Installation)
 
 ## Insights
