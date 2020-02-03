@@ -71,6 +71,14 @@
                 tail(unlist(strsplit(x,"/")),n=1)})) [1:10]
     ```
     * Then for all of the datasets that showed up, I searched each of their GEO Accession numbers in the GEO website and found two that interested me: one was [related to surgery: GSE66306](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi) while the other was [related to multisystematic disease: GSE108589](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi). I want to discuss both datasets with Dr.Isserlin before proceeding.
+    * I ended up choosing dataset GSE66306, as I was equally interested in both datasets and the only difference between the two was that this dataset had more samples, which is better to work with!
+
+2. Clean the data and map to HUGO symbols
+    * I have been following the general steps from [week 4 lecture](https://risserlin.github.io/BCB420-lectures-public/lecture4_data_exploration_and_normalization.html#1) to be able to clean my data.
+    * I am having an issue with mapping to HUGO symbols - my dataset is missing some ensembl gene ids, and has a column of gene names which are either current or archived HUGO symbols, or alias names. I have looked into multiple ways but have yet to find a solution yet.
+
+3. Apply Normalization
+    * Again, I followed the general steps from [week 4 lecture](https://risserlin.github.io/BCB420-lectures-public/lecture4_data_exploration_and_normalization.html#1), however I also want to take a look into if there are other ways to display my data instead of density plots and box plots. In other words, I want to check if these graphs are the best ways to display my data.
 
 ### _Conclusion_
 * TBD
