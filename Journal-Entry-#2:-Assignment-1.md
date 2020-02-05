@@ -8,8 +8,8 @@
 ## Repo Setup and Docker Installation
 ### _Duration_
 * **Start:** January 26, 2020
-* **End:** TBD
-* **Time Took:** TBD
+* **End:** February 4, 2020
+* **Time Took:** 55 hours
 
 ### _Objectives_
 1. Select an Expression Data Set
@@ -76,12 +76,18 @@
 2. Clean the data and map to HUGO symbols
     * I have been following the general steps from [week 4 lecture](https://risserlin.github.io/BCB420-lectures-public/lecture4_data_exploration_and_normalization.html#1) to be able to clean my data.
     * I am having an issue with mapping to HUGO symbols - my dataset is missing some ensembl gene ids, and has a column of gene names which are either current or archived HUGO symbols, or alias names. I have looked into multiple ways but have yet to find a solution yet.
+    * I found a few solutions, like removing LOC from some gene names and using those numbers as entrez gene ids, using the gene names given to find the real gene names and then use the real gene names to find the ensembl gene ids.
+    * The genes that originally had no ensembl gene ids ended up being duplicates! However, I kept them as they were such a small portion of my dataset.
 
 3. Apply Normalization
-    * Again, I followed the general steps from [week 4 lecture](https://risserlin.github.io/BCB420-lectures-public/lecture4_data_exploration_and_normalization.html#1), however I also want to take a look into if there are other ways to display my data instead of density plots and box plots. In other words, I want to check if these graphs are the best ways to display my data.
+    * Again, I followed the general steps from [week 4 lecture](https://risserlin.github.io/BCB420-lectures-public/lecture4_data_exploration_and_normalization.html#1), and I did some [research](#notes-and-references) on the different graphs to know when to use which graphs
 
 ### _Conclusion_
-* TBD
+* Datasets are DIFFICULT to clean!
+* Be aware of the possibility of missing data / identifiers you need, and trying to find alternative solutions
+* Even by the end, the data will never be "perfect!"
 
 ## Notes and References
-* TBD
+* [Mean-Variance plots](https://rdrr.io/bioc/edgeR/man/meanvar.html)
+* [MA plot](https://www.researchgate.net/post/How_to_explain_the_MA_plot_for_differential_expression_analysis_in_RNA-seq_data)
+* [Box-Plot](https://towardsdatascience.com/understanding-boxplots-5e2df7bcbd51)
