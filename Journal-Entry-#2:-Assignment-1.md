@@ -5,7 +5,7 @@
   * [Progress](#progress)
   * [Conclusion](#conclusion)
 * [Notes and References](#notes-and-references)
-## Repo Setup and Docker Installation
+## Assignment 1
 ### _Duration_
 * **Start:** January 26, 2020
 * **End:** February 4, 2020
