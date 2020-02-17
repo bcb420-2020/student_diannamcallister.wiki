@@ -16,5 +16,6 @@
 * [Journal Entry #1: GitHub Repo Setup & Docker Installation](https://github.com/bcb420-2020/student_diannamcallister/wiki/Journal-Entry-%231:-GitHub-Repo-Setup-&-Docker-Installation)
 * [Journal Entry #2: Assignment 1](https://github.com/bcb420-2020/student_diannamcallister/wiki/Journal-Entry-%232:-Assignment-1)
 * [Journal Entry #3: Annotation Dataset](https://github.com/bcb420-2020/student_diannamcallister/wiki/Journal-Entry-%233:-Annotation-Dataset)
+* [Journal Entry #4: G:Profiler](https://github.com/bcb420-2020/student_diannamcallister/wiki/Journal-Entry-%233:-G:Proflier)
 
 ## Insights
