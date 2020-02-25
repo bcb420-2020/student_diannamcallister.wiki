@@ -3,13 +3,11 @@
   * [Duration](#duration)
   * [Objectives](#objectives)
   * [Progress](#progress)
-  * [Conclusion](#conclusion)
-* [Notes and References](#notes-and-references)
 ## G:Profiler
 ### _Duration_
 * **Start:** February 16, 2020
-* **End:** TBD
-* **Time Took:** TBD
+* **End:** February 25, 2020
+* **Time Took:** 1 hour
 
 ### _Objectives_
 1. Go to [g:Profiler](https://biit.cs.ut.ee/gprofiler/gost)
@@ -30,7 +28,6 @@
         * Reactome: immune system, REAC:R-HSA-168256
         * WikiPathways: TYROBP Causal Network, WP:WP3945
     * How many genes are in each of the above genesets returned?
-        * DOUBLE CHECK: does geneset mean the same thing as term?
         * GO - immune response: 2286
         * Reactome - immune system: 2146
         * WikiPathways - TYROBP: 61
@@ -44,12 +41,7 @@
         * WikiPathways - The top term remains the same as before as the amount of genes included in it is below 500 (it is 61)
         * Overall, some genesets were removed from GO and Reactome that contained more than 500 genes as well as any genesets that contained less than 5 genesets 
     * Which of the 4 ovarian cancer expression subtypes do you think this list represents?
-        * 
+        * After much research to find out what the 4 ovarian cancer expression subtypes were and stumbling upon [this research article](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5373021/) which listed that the four subtypes were mesenchymal, immunoreactive, proliferative, and differentiated.
+        * Since the top term returned from GO and Reactome involved something with immune, it leads me to believe that the subtype is immunoreactive 
     * The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with in g:profiler?
         * 
-
-### _Conclusion_
-* TBD
-
-## Notes and References
-* TBD
