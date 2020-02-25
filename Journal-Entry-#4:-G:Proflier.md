@@ -42,6 +42,4 @@
         * Overall, some genesets were removed from GO and Reactome that contained more than 500 genes as well as any genesets that contained less than 5 genesets 
     * Which of the 4 ovarian cancer expression subtypes do you think this list represents?
         * After much research to find out what the 4 ovarian cancer expression subtypes were and stumbling upon [this research article](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5373021/) which listed that the four subtypes were mesenchymal, immunoreactive, proliferative, and differentiated.
-        * Since the top term returned from GO and Reactome involved something with immune, it leads me to believe that the subtype is immunoreactive 
-    * The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with in g:profiler?
-        * 
+        * Since the top term returned from GO and Reactome involved something with immune, it leads me to believe that the subtype is immunoreactive
