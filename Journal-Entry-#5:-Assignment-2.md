@@ -32,9 +32,9 @@
    * I used G:Profiler just as we did in the homework and it ran very smoothly!
 
 ### _Conclusion_
-    * Make sure to read the paper that your dataset comes from multiple times to understand all the information embedded in it, and use the correct package to fit your data's distribution!
-    * Always look for alternate packages that allow your dataset to perform the best it can if it is not working with another package (don't give up!)
-    * G:Profiler is a great tool to understand what certain genes' functions are in the body and how they work with other genes
+   * Make sure to read the paper that your dataset comes from multiple times to understand all the information embedded in it, and use the correct package to fit your data's distribution!
+   * Always look for alternate packages that allow your dataset to perform the best it can if it is not working with another package (don't give up!)
+   * G:Profiler is a great tool to understand what certain genes' functions are in the body and how they work with other genes
 
 ## Notes and References
 * I used the class lecture slides from [week 5](https://risserlin.github.io/BCB420-lectures-public/lecture5_differential_expression.html#1) and [week 6](https://risserlin.github.io/BCB420-lectures-public/lecture6_annotation_resources_and_prelim_ORA.html#1) to help write my code for this assignment.
