@@ -38,10 +38,10 @@
 
 ## Notes and References
 * I used the class lecture slides from [week 5](https://risserlin.github.io/BCB420-lectures-public/lecture5_differential_expression.html#1) and [week 6](https://risserlin.github.io/BCB420-lectures-public/lecture6_annotation_resources_and_prelim_ORA.html#1) to help write my code for this assignment.
-* You can import photos from your computer to your Rnotebook by doing [](path-to-img)
-* Further information about [GO](http://www.informatics.jax.org/vocab/gene_ontology/GO:0008150) and [Reactome](https://www.ebi.ac.uk/training/online/course/reactome-exploring-biological-pathways/when-use-reactome-0) is useful to determine if they should be used to "categorize" the genes from your dataset
-* How to create a [volcano plot](https://galaxyproject.github.io/training-material/topics/transcriptomics/tutorials/rna-seq-viz-with-volcanoplot/tutorial.html)
-* Find bibtex citations for R packages by typing into the R console: `citation(package = "<name of package>")` as described [here](https://www.blopig.com/blog/2013/07/citing-r-packages-in-your-thesispaperassignments/)
 * Understanding [eBayes](http://varianceexplained.org/r/empirical_bayes_baseball/)
 * Understanding [Multiple Hypothesis Testing](https://lib.dr.iastate.edu/cgi/viewcontent.cgi?article=7433&amp;context=etd)
 * Understanding [FDR values](http://seqanswers.com/forums/showthread.php?t=17011)
+* How to create a [volcano plot](https://galaxyproject.github.io/training-material/topics/transcriptomics/tutorials/rna-seq-viz-with-volcanoplot/tutorial.html)
+* Further information about [GO](http://www.informatics.jax.org/vocab/gene_ontology/GO:0008150) and [Reactome](https://www.ebi.ac.uk/training/online/course/reactome-exploring-biological-pathways/when-use-reactome-0) is useful to determine if they should be used to "categorize" the genes from your dataset
+* You can import photos from your computer to your Rnotebook by doing `[](path-to-img)`
+* Find bibtex citations for R packages by typing into the R console: `citation(package = "<name of package>")` as described [here](https://www.blopig.com/blog/2013/07/citing-r-packages-in-your-thesispaperassignments/)
