@@ -31,6 +31,9 @@
    * Just as I suspected, once I got the significant p-values, everything else just fell right into place!
    * I used G:Profiler just as we did in the homework and it ran very smoothly!
 
+4. Interpret and Document
+   * There were two articles that I found and compared to my results from g:profiler; [article 1](https://europepmc.org/article/pmc/pmc4662646) and [article 2](https://journals.sagepub.com/doi/full/10.1177/1457496913490467)
+
 ### _Conclusion_
    * Make sure to read the paper that your dataset comes from multiple times to understand all the information embedded in it, and use the correct package to fit your data's distribution!
    * Always look for alternate packages that allow your dataset to perform the best it can if it is not working with another package (don't give up!)
