@@ -25,3 +25,4 @@
 
 * [Journal Entry #3: Annotation Dataset](https://github.com/bcb420-2020/student_diannamcallister/wiki/Journal-Entry-%233:-Annotation-Dataset)
 * [Journal Entry #4: G:Profiler](https://github.com/bcb420-2020/student_diannamcallister/wiki/Journal-Entry-%234:-G:Proflier)
+* [Journal Entry #6: GSEA](https://github.com/bcb420-2020/student_diannamcallister/wiki/Journal-Entry-%236:-GSEA)
