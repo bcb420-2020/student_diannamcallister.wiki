@@ -8,7 +8,7 @@
 ### _Duration_
 * **Start:** March 8, 2020
 * **End:** March 9, 2020
-* **Time Took:** To analyze results: 20 min; to be able to run the program; 5+ hours
+* **Time Took:** To analyze results: 20 min; to be able to run the program: 5+ hours
 
 ### _Objectives_
 1. Download necessary files
