@@ -26,3 +26,15 @@
 * [Annotation Dataset](https://github.com/bcb420-2020/student_diannamcallister/wiki/Annotation-Dataset)
 * [G:Profiler](https://github.com/bcb420-2020/student_diannamcallister/wiki/G:Proflier)
 * [GSEA](https://github.com/bcb420-2020/student_diannamcallister/wiki/GSEA)
+
+**Readings**
+
+* [GEO]((https://github.com/bcb420-2020/student_diannamcallister/wiki/GEO)
+* [GEO2R](https://github.com/bcb420-2020/student_diannamcallister/wiki/GEO2R)
+* [PMID:27575621](https://github.com/bcb420-2020/student_diannamcallister/wiki/PMID:27575621)
+* [PMID:20196867](https://github.com/bcb420-2020/student_diannamcallister/wiki/PMID:20196867)
+* [PMID:30379879](https://github.com/bcb420-2020/student_diannamcallister/wiki/PMID:30379879)
+* [EdgeR](https://github.com/bcb420-2020/student_diannamcallister/wiki/EdgeR)
+* [Limma](https://github.com/bcb420-2020/student_diannamcallister/wiki/Limma)
+* [GSEA](https://github.com/bcb420-2020/student_diannamcallister/wiki/GSEA)
+* [GSVA](https://github.com/bcb420-2020/student_diannamcallister/wiki/GSVA)
