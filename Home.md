@@ -29,7 +29,7 @@
 
 **Readings**
 
-* [GEO]((https://github.com/bcb420-2020/student_diannamcallister/wiki/GEO)
+* [GEO](https://github.com/bcb420-2020/student_diannamcallister/wiki/GEO)
 * [GEO2R](https://github.com/bcb420-2020/student_diannamcallister/wiki/GEO2R)
 * [PMID:27575621](https://github.com/bcb420-2020/student_diannamcallister/wiki/PMID:27575621)
 * [PMID:20196867](https://github.com/bcb420-2020/student_diannamcallister/wiki/PMID:20196867)
