@@ -14,7 +14,7 @@
 ## Journal Entries
 **Understanding Material**
 * [Journal Entry #0: Preparatory Material Review](https://github.com/bcb420-2020/student_diannamcallister/wiki/Journal-Entry-%230:-Preparatory-Material-Review)
-* [Journal Entry #1: GitHub Repo Setup & Docker Installation](https://github.com/bcb420-2020/student_diannamcallister/wiki/Journal-Entry-%231:-GitHub-Repo-Setup-&-Docker-Installation)
+* [Journal Entry #1: GitHub Repo Setup & Docker Installation](https://github.com/bcb420-2020/student_diannamcallister/wiki/GitHub-Repo-Setup-&-Docker-Installation)
 
 **Assignments**
 
