@@ -13,16 +13,16 @@
 
 ## Journal Entries
 **Understanding Material**
-* [Journal Entry #0: Preparatory Material Review](https://github.com/bcb420-2020/student_diannamcallister/wiki/Journal-Entry-%230:-Preparatory-Material-Review)
-* [Journal Entry #1: GitHub Repo Setup & Docker Installation](https://github.com/bcb420-2020/student_diannamcallister/wiki/GitHub-Repo-Setup-&-Docker-Installation)
+* [Preparatory Material Review](https://github.com/bcb420-2020/student_diannamcallister/wiki/Preparatory-Material-Review)
+* [GitHub Repo Setup & Docker Installation](https://github.com/bcb420-2020/student_diannamcallister/wiki/GitHub-Repo-Setup-&-Docker-Installation)
 
 **Assignments**
 
-* [Journal Entry #2: Assignment 1](https://github.com/bcb420-2020/student_diannamcallister/wiki/Journal-Entry-%232:-Assignment-1)
-* [Journal Entry #5: Assignment 2](https://github.com/bcb420-2020/student_diannamcallister/wiki/Journal-Entry-%235:-Assignment-2)
+* [Assignment 1](https://github.com/bcb420-2020/student_diannamcallister/wiki/Assignment-1)
+* [Assignment 2](https://github.com/bcb420-2020/student_diannamcallister/wiki/Assignment-2)
 
 **Homework**
 
-* [Journal Entry #3: Annotation Dataset](https://github.com/bcb420-2020/student_diannamcallister/wiki/Journal-Entry-%233:-Annotation-Dataset)
-* [Journal Entry #4: G:Profiler](https://github.com/bcb420-2020/student_diannamcallister/wiki/Journal-Entry-%234:-G:Proflier)
-* [Journal Entry #6: GSEA](https://github.com/bcb420-2020/student_diannamcallister/wiki/Journal-Entry-%236:-GSEA)
+* [Annotation Dataset](https://github.com/bcb420-2020/student_diannamcallister/wiki/Annotation-Dataset)
+* [G:Profiler](https://github.com/bcb420-2020/student_diannamcallister/wiki/G:Proflier)
+* [GSEA](https://github.com/bcb420-2020/student_diannamcallister/wiki/GSEA)
