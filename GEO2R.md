@@ -3,7 +3,7 @@
   * [Duration](#duration)
   * [Summary](#summary)
 * [Notes and References](#notes-and-references)
-## GEO
+## GEO2R
 ### _Duration_
 * **Start:** March 18, 2020
 * **End:** March 18, 2020
