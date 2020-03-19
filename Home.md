@@ -25,7 +25,7 @@
 
 * [Annotation Dataset](https://github.com/bcb420-2020/student_diannamcallister/wiki/Annotation-Dataset)
 * [G:Profiler](https://github.com/bcb420-2020/student_diannamcallister/wiki/G:Proflier)
-* [GSEA](https://github.com/bcb420-2020/student_diannamcallister/wiki/GSEA)
+* [GSEA](https://github.com/bcb420-2020/student_diannamcallister/wiki/GSEA-Homework)
 
 **Readings**
 
