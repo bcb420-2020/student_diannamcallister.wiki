@@ -20,6 +20,7 @@
 
 * [Assignment 1](https://github.com/bcb420-2020/student_diannamcallister/wiki/Assignment-1)
 * [Assignment 2](https://github.com/bcb420-2020/student_diannamcallister/wiki/Assignment-2)
+* [Assignment 3](https://github.com/bcb420-2020/student_diannamcallister/wiki/Assignment-3)
 
 **Homework**
 
