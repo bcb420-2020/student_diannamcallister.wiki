@@ -32,7 +32,7 @@
 
 * [GEO](https://github.com/bcb420-2020/student_diannamcallister/wiki/GEO)
 * [GEO2R](https://github.com/bcb420-2020/student_diannamcallister/wiki/GEO2R)
-* [PMID:27575621](https://github.com/bcb420-2020/student_diannamcallister/wiki/PMID:27575621)
+* [Outdated Gene Annotations on Pathway Enrichment Analysis](https://github.com/bcb420-2020/student_diannamcallister/wiki/Outdated-Gene-Annotations-on-Pathway-Enrichment-Analysis)
 * [PMID:20196867](https://github.com/bcb420-2020/student_diannamcallister/wiki/PMID:20196867)
 * [PMID:30379879](https://github.com/bcb420-2020/student_diannamcallister/wiki/PMID:30379879)
 * [EdgeR](https://github.com/bcb420-2020/student_diannamcallister/wiki/EdgeR)
