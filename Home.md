@@ -34,7 +34,7 @@
 * [GEO2R](https://github.com/bcb420-2020/student_diannamcallister/wiki/GEO2R)
 * [Outdated Gene Annotations on Pathway Enrichment Analysis](https://github.com/bcb420-2020/student_diannamcallister/wiki/Outdated-Gene-Annotations-on-Pathway-Enrichment-Analysis)
 * [A scaling normalization method for differential expression analysis of RNA-seq data](https://github.com/bcb420-2020/student_diannamcallister/wiki/A-scaling-normalization-method-for-differential-expression-analysis-of-RNA-seq-data)
-* [PMID:30379879](https://github.com/bcb420-2020/student_diannamcallister/wiki/PMID:30379879)
+* [Comparison of normalization approaches for gene expression studies completed with high-throughput sequencing](https://github.com/bcb420-2020/student_diannamcallister/wiki/Comparison-of-normalization-approaches-for-gene-expression-studies-completed-with-high-throughput-sequencing)
 * [EdgeR](https://github.com/bcb420-2020/student_diannamcallister/wiki/EdgeR)
 * [Limma](https://github.com/bcb420-2020/student_diannamcallister/wiki/Limma)
 * [GSEA](https://github.com/bcb420-2020/student_diannamcallister/wiki/GSEA)
