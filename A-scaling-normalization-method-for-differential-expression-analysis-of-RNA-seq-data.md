@@ -1,9 +1,9 @@
 ## Table of Contents
-* [PMID:20196867](#pmid:20196867)
+* [A scaling normalization method for differential expression analysis of RNA-seq data](#scaling-normalization)
   * [Duration](#duration)
   * [Summary](#summary)
 * [Notes and References](#notes-and-references)
-## PMID:20196867
+## A scaling normalization method for differential expression analysis of RNA-seq data
 ### _Duration_
 * **Start:** March 18, 2020
 * **End:** March 19, 2020
