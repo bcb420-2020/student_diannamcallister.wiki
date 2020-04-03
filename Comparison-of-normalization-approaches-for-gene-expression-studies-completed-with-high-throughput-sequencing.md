@@ -1,9 +1,9 @@
 ## Table of Contents
-* [PMID:20196867](#pmid:30379879)
+* [Comparison of normalization approaches for gene expression studies completed with high-throughput sequencing](#normalization-approaches)
   * [Duration](#duration)
   * [Summary](#summary)
 * [Notes and References](#notes-and-references)
-## PMID:30379879
+## Comparison of normalization approaches for gene expression studies completed with high-throughput sequencing
 ### _Duration_
 * **Start:** March 19, 2020
 * **End:** March 19, 2020
